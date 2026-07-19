@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://cyq3wlnvpdppe"]
 
 [ext_resource type="Script" uid="uid://cwg0x7gqofr7r" path="res://addons/2026_07_19_gdp_roller_wheel/script/roller_character_move.gd" id="1_boehi"]
-[ext_resource type="PackedScene" uid="uid://py8u1mesct4e" path="res://addons/2026_07_19_gdp_roller_wheel/3d/arcade_wheel/wheel_hardware_body.glb" id="2_hk5gt"]
-[ext_resource type="PackedScene" uid="uid://brl2upk7r1qgj" path="res://addons/2026_07_19_gdp_roller_wheel/3d/arcade_wheel/wheel_side_part.glb" id="3_d6tvf"]
-[ext_resource type="PackedScene" uid="uid://bv2kbon6v1die" path="res://addons/2026_07_19_gdp_roller_wheel/3d/arcade_wheel/rollo_wheel_body.glb" id="4_u2wtp"]
-[ext_resource type="PackedScene" uid="uid://bjfyr7o68vpxs" path="res://addons/2026_07_19_gdp_roller_wheel/3d/arcade_wheel/wheel_middle.glb" id="5_3gawu"]
-[ext_resource type="PackedScene" uid="uid://3ajef2rkvaib" path="res://addons/2026_07_19_gdp_roller_wheel/3d/arcade_wheel/rollo_wheel.glb" id="6_hli21"]
+[ext_resource type="PackedScene" uid="uid://py8u1mesct4e" path="res://addons/2026_07_19_gdp_roller_wheel/assets/3d/arcade_wheel/wheel_hardware_body.glb" id="2_hk5gt"]
+[ext_resource type="PackedScene" uid="uid://brl2upk7r1qgj" path="res://addons/2026_07_19_gdp_roller_wheel/assets/3d/arcade_wheel/wheel_side_part.glb" id="3_d6tvf"]
+[ext_resource type="PackedScene" uid="uid://bv2kbon6v1die" path="res://addons/2026_07_19_gdp_roller_wheel/assets/3d/arcade_wheel/rollo_wheel_body.glb" id="4_u2wtp"]
+[ext_resource type="PackedScene" uid="uid://bjfyr7o68vpxs" path="res://addons/2026_07_19_gdp_roller_wheel/assets/3d/arcade_wheel/wheel_middle.glb" id="5_3gawu"]
+[ext_resource type="PackedScene" uid="uid://3ajef2rkvaib" path="res://addons/2026_07_19_gdp_roller_wheel/assets/3d/arcade_wheel/rollo_wheel.glb" id="6_hli21"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_luvw2"]
 
